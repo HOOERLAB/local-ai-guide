@@ -1,0 +1,17 @@
+{
+  "updated": "2026-12-25",
+  "models": [
+    {
+      "name": "Qwen3 Abliterated",
+      "org": "huihui-ai"
+    },
+    {
+      "name": "Dolphin",
+      "org": "cognitivecomputations"
+    },
+    {
+      "name": "Hermes",
+      "org": "NousResearch"
+    }
+  ]
+}
