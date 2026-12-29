@@ -4,6 +4,8 @@ Local Uncensored AI on iPhone · 不联网 · 不审核 · 不用电脑
 
 专属页面：https://hooerlab.github.io/local-ai-guide/
 
+⚡ HOOERLAB 三件套：[zemo-lab 中文自签活源](https://hooerlab.github.io/zemo-lab/) · [muse-zh-hub 中文技能活源](https://hooerlab.github.io/muse-zh-hub/)
+
 ## 一 · 选哪个
 
 新手 Off Grid AI 一个 App 搞定；想玩大模型上 PocketPal。
