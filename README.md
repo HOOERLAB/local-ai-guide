@@ -1,3 +1,5 @@
+**中文** | [English](README.en.md)
+
 # 本地无审核 AI 全套指南
 
 Local Uncensored AI on iPhone · 不联网 · 不审核 · 不用电脑
