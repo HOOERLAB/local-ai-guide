@@ -1,17 +1,96 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
+  "note": "人工精选清单；downloads/last_modified 由 update_models.py 从 Hugging Face 公开 API 刷新，不承诺自动周更。",
   "models": [
     {
-      "name": "Qwen3 Abliterated",
-      "org": "huihui-ai"
+      "name": "Huihui-Qwen3-4B-abliterated-v2 (GGUF)",
+      "org": "mradermacher",
+      "repo": "mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF",
+      "params": "4B",
+      "quant": "Q4_K_M",
+      "size_gb": 2.5,
+      "zh": "首选入门：快、中文好、去审核版。8GB 内存机型也能跑。",
+      "en": "Best starter: fast, strong Chinese, abliterated. Runs on 8GB-RAM phones.",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF",
+      "downloads": 15026,
+      "last_modified": "2026-12-08",
+      "q4_k_m_gb": 2.5,
+      "download_url": "https://huggingface.co/mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF/resolve/main/Huihui-Qwen3-4B-abliterated-v2.Q4_K_M.gguf"
     },
     {
-      "name": "Dolphin",
-      "org": "cognitivecomputations"
+      "name": "Huihui-Qwen3-8B-abliterated-v2 (GGUF)",
+      "org": "ggufvault",
+      "repo": "ggufvault/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "params": "8B",
+      "quant": "Q4_K_M",
+      "size_gb": 5.5,
+      "zh": "更聪明，中文与推理明显强于 4B；建议 12GB 内存机型，生成时发热正常。",
+      "en": "Smarter than 4B in Chinese and reasoning; best on 12GB-RAM phones, expect heat.",
+      "url": "https://huggingface.co/ggufvault/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+      "downloads": 7840,
+      "last_modified": "2026-12-29",
+      "q4_k_m_gb": 5.49,
+      "download_url": "https://huggingface.co/ggufvault/Huihui-Qwen3-8B-abliterated-v2-GGUF/resolve/main/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M.gguf"
     },
     {
-      "name": "Hermes",
-      "org": "NousResearch"
+      "name": "Dolphin3.0-Llama3.1-8B (GGUF)",
+      "org": "bartowski",
+      "repo": "bartowski/Dolphin3.0-Llama3.1-8B-GGUF",
+      "params": "8B",
+      "quant": "Q4_K_M",
+      "size_gb": 4.9,
+      "zh": "老牌无审核微调，英文与角色扮演强，中文一般。",
+      "en": "Classic uncensored fine-tune; strong English/roleplay, weaker Chinese.",
+      "url": "https://huggingface.co/bartowski/Dolphin3.0-Llama3.1-8B-GGUF",
+      "downloads": 60938,
+      "last_modified": "2025-01-05",
+      "q4_k_m_gb": 4.92,
+      "download_url": "https://huggingface.co/bartowski/Dolphin3.0-Llama3.1-8B-GGUF/resolve/main/Dolphin3.0-Llama3.1-8B-Q4_K_M.gguf"
+    },
+    {
+      "name": "Hermes-3-Llama-3.1-8B (GGUF)",
+      "org": "NousResearch",
+      "repo": "NousResearch/Hermes-3-Llama-3.1-8B-GGUF",
+      "params": "8B",
+      "quant": "Q4_K_M",
+      "size_gb": 4.9,
+      "zh": "官方 GGUF，指令跟随与工具调用取向，拒绝较少但不是完全无审核。",
+      "en": "Official GGUF; instruction/tool-use oriented, fewer refusals but not fully uncensored.",
+      "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF",
+      "downloads": 34972,
+      "last_modified": "2024-08-23",
+      "q4_k_m_gb": 4.92,
+      "download_url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/resolve/main/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf"
+    },
+    {
+      "name": "DeepSeek-R1-Distill-Qwen-7B-abliterated (GGUF)",
+      "org": "mradermacher",
+      "repo": "mradermacher/DeepSeek-R1-Distill-Qwen-7B-abliterated-GGUF",
+      "params": "7B",
+      "quant": "Q4_K_M",
+      "size_gb": 4.7,
+      "zh": "推理蒸馏去审核版，先想后答，速度慢于普通对话模型。",
+      "en": "Reasoning distill, abliterated; thinks before answering, slower than chat models.",
+      "url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-7B-abliterated-GGUF",
+      "downloads": 7977,
+      "last_modified": "2025-01-30",
+      "q4_k_m_gb": 4.68,
+      "download_url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-7B-abliterated-GGUF/resolve/main/DeepSeek-R1-Distill-Qwen-7B-abliterated.Q4_K_M.gguf"
+    },
+    {
+      "name": "Llama-3.2-3B-Instruct-abliterated (GGUF)",
+      "org": "RichardErkhov",
+      "repo": "RichardErkhov/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-gguf",
+      "params": "3B",
+      "quant": "Q4_K_M",
+      "size_gb": 2.0,
+      "zh": "小而快，老机型/低内存兜底，中文弱于 Qwen3-4B。",
+      "en": "Small and fast fallback for older phones; weaker Chinese than Qwen3-4B.",
+      "url": "https://huggingface.co/RichardErkhov/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-gguf",
+      "downloads": 4427,
+      "last_modified": "2024-10-02",
+      "q4_k_m_gb": 2.24,
+      "download_url": "https://huggingface.co/RichardErkhov/huihui-ai_-_Llama-3.2-3B-Instruct-abliterated-gguf/resolve/main/Llama-3.2-3B-Instruct-abliterated.Q4_K_M.gguf"
     }
   ]
 }
